@@ -2,7 +2,7 @@
 
 Numerical experiments for the scalar-curvature results of
 
-> F. Ferri, *Geometric radiation: polarization of singularities for the linearized Ricci and scalar curvature equations* (preprint)
+> F. Ferri, [*Geometric radiation: polarization of singularities for the linearized Ricci and scalar curvature equations*](https://github.com/kingfede/geomrad) (preprint)
 
 in dimension two, for Riemannian and Lorentzian background metrics.
 
