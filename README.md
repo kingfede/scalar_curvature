@@ -127,8 +127,8 @@ python scripts/run_all.py            # everything, about 15 minutes on 2 CPU cor
 
 ## Companion repositories
 
-- [geometric_radiation_2d](../geometric_radiation_2d): the conformal factor in dimension two, driven by a source.
-- [gravitational_waves](../gravitational_waves): the light-cone polarizations of $\mathrm{Ric}'(g)$ in dimension four.
+- [geometric_radiation_2d](https://github.com/kingfede/geometric_radiation_2d): the conformal factor in dimension two, driven by a source.
+- [gravitational_waves](https://github.com/kingfede/gravitational_waves): the light-cone polarizations of $\mathrm{Ric}'(g)$ in dimension four.
 
 ## License
 
